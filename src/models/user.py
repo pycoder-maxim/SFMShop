@@ -1,0 +1,11 @@
+from src.models.exceptions import InvalidEmailError
+
+class User:
+    def __init__(self, name, email):
+        self.name = name
+        if "@" not in email:
+            raise InvalidEmailError("Неверный формат email")
+        self.email = email
+    
+    def get_info(self):
+        return f"Пользователь: {self.name}, Email: {self.email}"
