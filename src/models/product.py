@@ -44,3 +44,13 @@ class Product:
 
         discounted_price = self.price * (1 - discount_percent / 100)
         return round(discounted_price, 2)
+
+    def check_stock(self, requested_quantity):
+        return self.quantity >= requested_quantity
+
+    def update_stock(self, new_quantity):
+        if new_quantity < 0:
+            raise ValueError("Количество не может быть отрицательным")
+        self.quantity = new_quantity
+        return self.quantity
+
