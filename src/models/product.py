@@ -59,3 +59,18 @@ class Product:
         weight_factor = self.quantity * 0.1
         shipping_cost = distance_km * base_rate * (1 + weight_factor)
         return round(shipping_cost, 2)
+
+    def get_category(self):
+        """
+        Возвращает категорию товара
+
+        Returns:
+            str: Категория товара
+        """
+        categories = {
+            "Ноутбук": "Электроника",
+            "Мышь": "Компьютерные аксессуары",
+            "Клавиатура": "Компьютерные аксессуары",
+            "Телефон": "Электроника"
+        }
+        return categories.get(self.name, "Другое")
