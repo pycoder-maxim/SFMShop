@@ -54,3 +54,7 @@ class Product:
         self.quantity = new_quantity
         return self.quantity
 
+
+# Inventory management system
+
+# Inventory management system
