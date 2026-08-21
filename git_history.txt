@@ -1,0 +1,13 @@
+*   291d6da Объединены изменения из main: добавлены методы calculate_shipping и get_category
+|\  
+| * 36cc479 Добавлен метод get_category в класс Product
+* | 0aaa91f Добавлен метод calculate_shipping в класс Product
+|/  
+| * 9b7b291 Add inventory management system comment
+| * b57803d Add check_stock and update_stock methods to Product class
+| * 1e26706 Добавлены утилиты calculations.py, обновлен основной код и модели
+| * 877726b Добавлены все модели SFMShop с методом скидок
+|/  
+* c329057 Добавлен базовый код SFMShop
+* 7d18d32 Добавлен .gitignore
+* bd9dbea Добавлен .gitignore

@@ -1,0 +1,21 @@
+commit ff8503dc92ab6ca9dc1f0925be52dc144ec083de
+Merge: c48fa48 b30cb48
+Author: pycoder-maxim <markovm2023@yandex.ru>
+Date:   Fri Aug 21 16:48:08 2026 +0300
+
+    Разрешён конфликт в get_total_price: скидка 10% + округление до двух знаков
+
+diff --cc src/models/product.py
+index e2ebf0f,ae0b481..ead3085
+--- a/src/models/product.py
++++ b/src/models/product.py
+@@@ -75,5 -75,5 +75,5 @@@ class Product
+          return categories.get(self.name, "Другое")
+  
+      def get_total_price(self):
+-         # Ветка feature/add-discount: цена со скидкой 10%
+-         return self.price * self.quantity * 0.9
+ -        # Ветка feature/round-price: округление до двух знаков
+ -        return round(self.price * self.quantity, 2)
+++        # объединили обе ветки: скидка 10% + округление до двух знаков
+++        return round(self.price * self.quantity * 0.9, 2)

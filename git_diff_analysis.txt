@@ -1,0 +1,27 @@
+# Анализ изменений в проекте SFMShop
+
+## Сравнение main и feature/add-logging
+В ветке feature/add-logging добавлен новый файл src/utils/logger.py.
+Этот файл содержит функции для логирования: log(), error(), info().
+Изменения не затрагивают существующий код, только добавляют новую функциональность.
+
+## Сравнение main и feature/add-caching
+В ветке feature/add-caching добавлен новый файл src/utils/cache.py.
+Этот файл содержит функции для кэширования: get(), set(), clear(), has().
+Кэширование позволяет временно хранить данные для быстрого доступа.
+
+## Конфликты
+Был создан конфликт в src/models/product.py при слиянии веток:
+- feature/add-discount: изменил get_total_price для учета скидки (return self.price * self.quantity * 0.9)
+- feature/round-price: изменил get_total_price для округления (return round(self.price * self.quantity, 2))
+
+Конфликт разрешен путем объединения обоих изменений:
+get_total_price теперь возвращает цену со скидкой 10% и округленную до двух знаков.
+return round(self.price * self.quantity * 0.9, 2)
+
+## Итоги
+В проекте успешно применены основные паттерны Git workflow:
+- Feature-ветки для изолированной разработки
+- Слияние с разрешением конфликтов
+- Анализ изменений через diff и log
+- Переключение между ветками для проверки изоляции изменений

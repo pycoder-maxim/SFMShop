@@ -1,0 +1,27 @@
+diff --git a/src/models/product.py b/src/models/product.py
+index ead3085..853ba89 100644
+--- a/src/models/product.py
++++ b/src/models/product.py
+@@ -73,7 +73,3 @@ class Product:
+             "Телефон": "Электроника"
+         }
+         return categories.get(self.name, "Другое")
+-
+-    def get_total_price(self):
+-        # объединили обе ветки: скидка 10% + округление до двух знаков
+-        return round(self.price * self.quantity * 0.9, 2)
+diff --git a/src/utils/logger.py b/src/utils/logger.py
+new file mode 100644
+index 0000000..5d673ad
+--- /dev/null
++++ b/src/utils/logger.py
+@@ -0,0 +1,9 @@
++# src/utils/logger.py
++def log(message):
++    print(f"[LOG] {message}")
++
++def error(message):
++    print(f"[ERROR] {message}")
++
++def info(message):
++    print(f"[INFO] {message}")

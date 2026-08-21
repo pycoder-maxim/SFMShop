@@ -1,0 +1,8 @@
+  feature/add-discount-system
+  feature/add-inventory-management
+* feature/add-shipping
+  feature/inventory-management-v2
+  main
+  remotes/origin/feature/add-inventory-management
+  remotes/origin/feature/add-shipping
+  remotes/origin/feature/inventory-management-v2

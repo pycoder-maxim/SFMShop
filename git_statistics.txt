@@ -1,0 +1,53 @@
+commit 291d6dad44a4f9aa76e2dc69891e192ad3d3866e
+Merge: 0aaa91f 36cc479
+Author: pycoder-maxim <markovm2023@yandex.ru>
+Date:   Tue Aug 18 13:49:23 2026 +0300
+
+    Объединены изменения из main: добавлены методы calculate_shipping и get_category
+
+commit 36cc4796a17b6d3366ee90a554e99e915163cd29
+Author: pycoder-maxim <markovm2023@yandex.ru>
+Date:   Tue Aug 18 13:29:57 2026 +0300
+
+    Добавлен метод get_category в класс Product
+
+ src/models/product.py | 75 +++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 75 insertions(+)
+
+commit 0aaa91f0c9606c0e1c7232c8b74a7f2f8de7fbb1
+Author: pycoder-maxim <markovm2023@yandex.ru>
+Date:   Tue Aug 18 13:17:36 2026 +0300
+
+    Добавлен метод calculate_shipping в класс Product
+
+ src/models/product.py | 61 +++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 61 insertions(+)
+
+commit c3290579e1cd175b8c85c99cfe558e67e1b60da8
+Author: pycoder-maxim <markovm2023@yandex.ru>
+Date:   Thu Aug 13 17:56:13 2026 +0300
+
+    Добавлен базовый код SFMShop
+
+ README.md       |  6 ++++++
+ src/__init__.py |  0
+ src/main.py     | 55 +++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 3 files changed, 61 insertions(+)
+
+commit 7d18d32bac35f587f698b991104574afdd3ca79e
+Author: pycoder-maxim <markovm2023@yandex.ru>
+Date:   Thu Aug 13 17:54:49 2026 +0300
+
+    Добавлен .gitignore
+
+ .gitignore | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit bd9dbea812396ab30bbe6f207ea54852b16d8484
+Author: pycoder-maxim <markovm2023@yandex.ru>
+Date:   Thu Aug 13 17:53:15 2026 +0300
+
+    Добавлен .gitignore
+
+ .gitignore | 27 +++++++++++++++++++++++++++
+ 1 file changed, 27 insertions(+)

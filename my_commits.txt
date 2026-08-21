@@ -1,0 +1,6 @@
+291d6da Объединены изменения из main: добавлены методы calculate_shipping и get_category
+36cc479 Добавлен метод get_category в класс Product
+0aaa91f Добавлен метод calculate_shipping в класс Product
+c329057 Добавлен базовый код SFMShop
+7d18d32 Добавлен .gitignore
+bd9dbea Добавлен .gitignore
