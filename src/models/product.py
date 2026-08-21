@@ -73,3 +73,7 @@ class Product:
             "Телефон": "Электроника"
         }
         return categories.get(self.name, "Другое")
+
+    def get_total_price(self):
+        # Ветка feature/round-price: округление до двух знаков
+        return round(self.price * self.quantity, 2)
