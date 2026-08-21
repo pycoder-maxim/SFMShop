@@ -75,5 +75,5 @@ class Product:
         return categories.get(self.name, "Другое")
 
     def get_total_price(self):
-        # Ветка feature/add-discount: цена со скидкой 10%
-        return self.price * self.quantity * 0.9
+        # объединили обе ветки: скидка 10% + округление до двух знаков
+        return round(self.price * self.quantity * 0.9, 2)
