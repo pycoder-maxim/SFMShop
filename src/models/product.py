@@ -73,3 +73,7 @@ class Product:
             "Телефон": "Электроника"
         }
         return categories.get(self.name, "Другое")
+
+    def get_total_price(self):
+        # Ветка feature/add-discount: цена со скидкой 10%
+        return self.price * self.quantity * 0.9
